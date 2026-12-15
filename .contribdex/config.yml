@@ -1,0 +1,27 @@
+# ContribDex configuration — https://github.com/Boblebol/contribdex/blob/main/docs/USAGE.md
+theme:
+  preset: collector
+  mode: dark
+
+project:
+  name: 82-0 Helper
+  tagline: Real-time Classic mode NBA draft advisor extension for 82-0.com.
+  description: Manifest V3 Chromium extension with bundled historical NBA stats, pick impact scoring, and reroll probabilities.
+  homepage: https://82-0-helper.alexandre-enouf.fr/
+  highlights:
+    - Manifest V3
+    - Zero Telemetry
+    - Historical NBA Stats
+  links:
+    - label: Landing Page
+      url: https://82-0-helper.alexandre-enouf.fr/
+
+defaultType: colorless
+types:
+  Boblebol: fire
+languageTypes:
+  typescript: lightning
+  javascript: lightning
+  css: psychic
+descriptions:
+  Boblebol: "Creator of 82-0 Helper — Classic mode NBA draft advisor for 82-0.com."

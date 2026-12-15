@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-15T15:12:26.401Z",
+  "repo": {
+    "provider": "github",
+    "fullName": "Boblebol/82-0-helper",
+    "description": "Helper extension for 82-0 ",
+    "primaryLanguage": "TypeScript",
+    "stars": 0,
+    "url": "https://github.com/Boblebol/82-0-helper",
+    "latestRelease": "v0.2.0"
+  },
+  "site": {
+    "theme": {
+      "preset": "collector",
+      "mode": "dark"
+    },
+    "project": {
+      "name": "82-0 Helper",
+      "tagline": "Real-time Classic mode NBA draft advisor extension for 82-0.com.",
+      "description": "Manifest V3 Chromium extension with bundled historical NBA stats, pick impact scoring, and reroll probabilities.",
+      "homepage": "https://82-0-helper.alexandre-enouf.fr/",
+      "links": [
+        {
+          "label": "Landing Page",
+          "url": "https://82-0-helper.alexandre-enouf.fr/"
+        }
+      ],
+      "highlights": [
+        "Manifest V3",
+        "Zero Telemetry",
+        "Historical NBA Stats"
+      ]
+    }
+  },
+  "nextSerial": 4,
+  "contributors": {
+    "github:10797812": {
+      "id": "github:10797812",
+      "login": "Boblebol",
+      "name": "Boblebol",
+      "bio": "Creator of 82-0 Helper — Classic mode NBA draft advisor for 82-0.com.",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/10797812?v=4",
+      "profileUrl": "https://github.com/Boblebol",
+      "currentScore": 174,
+      "highestRarity": "prism",
+      "cards": [
+        {
+          "serial": 1,
+          "rarity": "common",
+          "stage": 0,
+          "evolvesFrom": null,
+          "hp": 50,
+          "type": "fire",
+          "scoreAtUnlock": 1,
+          "attacks": [
+            {
+              "name": "Hotfix Spark",
+              "cost": 1,
+              "damage": 20,
+              "metric": ""
+            },
+            {
+              "name": "Blazing Build",
+              "cost": 2,
+              "damage": 60,
+              "metric": ""
+            }
+          ],
+          "statsSnapshot": {
+            "commits": 2,
+            "prsMerged": 0,
+            "issuesClosed": 0,
+            "additions": 668,
+            "deletions": 158
+          },
+          "unlockedAt": "2026-12-15T15:12:26.401Z",
+          "releaseTag": "v0.2.0"
+        },
+        {
+          "serial": 2,
+          "rarity": "holo",
+          "stage": 1,
+          "evolvesFrom": "Boblebol (Common)",
+          "hp": 90,
+          "type": "fire",
+          "scoreAtUnlock": 30,
+          "attacks": [
+            {
+              "name": "Flame Graph",
+              "cost": 2,
+              "damage": 50,
+              "metric": ""
+            },
+            {
+              "name": "Blazing Build",
+              "cost": 2,
+              "damage": 90,
+              "metric": ""
+            }
+          ],
+          "statsSnapshot": {
+            "commits": 8,
+            "prsMerged": 0,
+            "issuesClosed": 0,
+            "additions": 2302,
+            "deletions": 546
+          },
+          "unlockedAt": "2026-12-15T15:12:26.401Z",
+          "releaseTag": "v0.2.0"
+        },
+        {
+          "serial": 3,
+          "rarity": "prism",
+          "stage": 2,
+          "evolvesFrom": "Boblebol (Holo)",
+          "hp": 150,
+          "type": "fire",
+          "scoreAtUnlock": 174,
+          "attacks": [
+            {
+              "name": "Hotfix Spark",
+              "cost": 2,
+              "damage": 80,
+              "metric": ""
+            },
+            {
+              "name": "Force Push",
+              "cost": 2,
+              "damage": 120,
+              "metric": ""
+            }
+          ],
+          "statsSnapshot": {
+            "commits": 47,
+            "prsMerged": 1,
+            "issuesClosed": 0,
+            "additions": 13354,
+            "deletions": 3165
+          },
+          "unlockedAt": "2026-12-15T15:12:26.401Z",
+          "releaseTag": "v0.2.0"
+        }
+      ]
+    }
+  }
+}
