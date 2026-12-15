@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="88" height="116" viewBox="0 0 88 116" role="img" aria-label="Boblebol · PRISM · 174 pts">
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="116" viewBox="0 0 88 116" role="img" aria-label="Boblebol · PRISM · 186 pts">
   <defs>
     <linearGradient id="chibi-frame" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#67e8f9"/>
@@ -35,6 +35,6 @@
   <text x="44" y="52" text-anchor="middle" fill="#0f172a" font-family="system-ui,sans-serif" font-size="13" font-weight="900">BO</text>
   <text x="44" y="88" text-anchor="middle" fill="#ffffff" font-family="system-ui,sans-serif" font-size="9.2" font-weight="900">Boblebol</text>
   <rect x="9" y="94" width="70" height="13" rx="6.5" fill="rgba(0,0,0,0.42)"/>
-  <text x="44" y="102.8" text-anchor="middle" fill="#ffffff" font-family="system-ui,sans-serif" font-size="6.6" font-weight="800">PRISM · 174</text>
+  <text x="44" y="102.8" text-anchor="middle" fill="#ffffff" font-family="system-ui,sans-serif" font-size="6.6" font-weight="800">PRISM · 186</text>
   <rect x="4" y="4" width="80" height="108" rx="8" fill="url(#chibi-sheen)"/>
 </svg>
